@@ -3,8 +3,8 @@
 Prototype dual-deck DJ controller tested in Wokwi before moving to real hardware and USB MIDI output.
 
 ## Simulation & Demo
-- - Wokwi Project: [sp32-dj-deck on Wok](https://wokwi.com/projects/484492062498871297)
-  
+- Wokwi Project: [esp32-dj-deck on Wokwi](https://wokwi.com/projects/484492062498871297)
+- Status: Wiring and boot test only — USB MIDI and DJ software integration require the physical ESP32-S3 hardware.
 
 ## Bill of Materials (BOM)
 | Qty | Component | Notes |
