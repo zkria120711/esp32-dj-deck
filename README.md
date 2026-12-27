@@ -35,4 +35,6 @@ Power: `3V3` for encoder/potentiometer VCC; `G` (GND) shared across all parts.
 ## Repo Files
 - `sketch.ino` — Firmware test sketch printing encoder, potentiometer, and button events to Serial at `115200` baud.
 - `diagram.json` — Wokwi wiring layout.
+<img width="746" height="651" alt="Screenshot 2026-12-27 165507" src="https://github.com/user-attachments/assets/34c7a4c0-2abb-43c1-a9f4-46d3b4afce97" />
+
 
